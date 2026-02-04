@@ -34,5 +34,15 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'google' => [
+    'client_id' => env('GOOGLE_CLIENT_ID'),
+    'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+    'redirect' => env('APP_URL') . '/auth/google/callback',
+],
+'yandex' => [
+    'client_id' => env('YANDEX_CLIENT_ID'),
+    'client_secret' => env('YANDEX_CLIENT_SECRET'),
+    'redirect' => env('YANDEX_REDIRECT_URI', 'http://localhost:8000/auth/yandex/callback'),
+],
 
 ];

@@ -60,6 +60,20 @@ return [
             'report' => false,
         ],
 
+        'local_avatars' => [
+            'driver' => 'local',
+            'root' => env('AVATAR_STORAGE_PATH', 'C:/avatars'),
+            'url' => env('APP_URL') . '/storage/avatars',
+            'visibility' => 'public',
+        ],
+
+        'public_avatars' => [
+            'driver' => 'local',
+            'root' => storage_path('app/public/avatars'),
+            'url' => env('APP_URL') . '/storage/avatars',
+            'visibility' => 'public',
+        ],
+
     ],
 
     /*
